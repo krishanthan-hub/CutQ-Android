@@ -11,7 +11,7 @@ CutQ is a high-end Android application designed to bridge the gap between custom
 - **Secure Authentication:** Firebase-powered Phone OTP login with support for region-specific configurations.
 - **Promotions & Offers:** Integrated "Limited Offer" claim system for first-time users.
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **UI:** [Jetpack Compose](https://developer.android.com/jetpack/compose) (100% Declarative UI)
 - **Architecture:** MVVM (Model-View-ViewModel) with State management
@@ -21,7 +21,7 @@ CutQ is a high-end Android application designed to bridge the gap between custom
 - **Maps:** [OSMDroid](https://github.com/osmdroid/osmdroid) for location-based discovery
 - **Language:** [Kotlin](https://kotlinlang.org/)
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 To get this project running locally, follow these steps:
 
@@ -46,3 +46,12 @@ Make sure to whitelist your local SHA-1 fingerprint in the Firebase project sett
 Open the project in Android Studio (Ladybug or newer).
 ◦
 Sync Gradle and run the app on a physical device or emulator.
+
+**Contributing**
+
+This project is open for collaboration! To contribute:
+1.Fork the Project
+2.Create your Feature Branch (git checkout -b feature/AmazingFeature)
+3.Commit your Changes (git commit -m 'Add some AmazingFeature')
+4.Push to the Branch (git push origin feature/AmazingFeature)
+5.Open a Pull Request
