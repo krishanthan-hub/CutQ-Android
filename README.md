@@ -1,0 +1,29 @@
+# CutQ - Premium Salon & Barber Booking App 
+
+CutQ is a high-end Android application designed to bridge the gap between customers and premium grooming services. Built with a focus on luxury aesthetics and a seamless user experience, CutQ allows users to discover top-rated salons, manage appointments, and claim exclusive grooming offers.
+
+## Key Features
+
+- **Luxury UI/UX:** A sleek "Gold & Black" premium theme built entirely with Jetpack Compose.
+- **Dual Mode Access:** Specialized flows for both **Customers** (discovery & booking) and **Barbers** (dashboard & management).
+- **Smart Discovery:** Filter salons by categories (Top Rated, Near Me, Open Now) and search for specific services or barbers.
+- **Appointment Management:** Real-time booking requests, history tracking, and status updates.
+- **Secure Authentication:** Firebase-powered Phone OTP login with support for region-specific configurations.
+- **Promotions & Offers:** Integrated "Limited Offer" claim system for first-time users.
+
+## 🛠 Tech Stack
+
+- **UI:** [Jetpack Compose](https://developer.android.com/jetpack/compose) (100% Declarative UI)
+- **Architecture:** MVVM (Model-View-ViewModel) with State management
+- **Backend:** [Firebase](https://firebase.google.com/) (Auth, Firestore, Cloud Messaging)
+- **Networking:** [Retrofit](https://square.github.io/retrofit/) & Gson for API communication
+- **Image Loading:** [Coil](https://coil-kt.github.io/coil/)
+- **Maps:** [OSMDroid](https://github.com/osmdroid/osmdroid) for location-based discovery
+- **Language:** [Kotlin](https://kotlinlang.org/)
+
+## ⚙️ Setup Instructions
+
+To get this project running locally, follow these steps:
+
+1. **Clone the repository:**
+   
