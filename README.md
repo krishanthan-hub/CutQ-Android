@@ -27,3 +27,22 @@ To get this project running locally, follow these steps:
 
 1. **Clone the repository:**
    
+2.Add Firebase Configuration:
+◦
+Go to the Firebase Console.
+◦
+Create a new project and add an Android App with the package name com.cutq.lk.
+◦
+Download the google-services.json file and place it in the app/ directory.
+
+3.Enable Authentication:
+◦
+In Firebase Console, enable Phone Authentication.
+◦
+Make sure to whitelist your local SHA-1 fingerprint in the Firebase project settings.
+
+4.Build & Run:
+◦
+Open the project in Android Studio (Ladybug or newer).
+◦
+Sync Gradle and run the app on a physical device or emulator.
