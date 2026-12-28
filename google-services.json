@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "621226774841",
+    "project_id": "cutq-9968d",
+    "storage_bucket": "cutq-9968d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621226774841:android:e7fa731b456a5cd82418e8",
+        "android_client_info": {
+          "package_name": "com.cutq.lk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCblxZYKUiFyRD87GiQo6Dn_yprfDlhnjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
