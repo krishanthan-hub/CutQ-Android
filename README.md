@@ -50,6 +50,7 @@ Sync Gradle and run the app on a physical device or emulator.
 ## Contributing
 
 This project is open for collaboration! To contribute:
+
 1.Fork the Project
 
 2.Create your Feature Branch (git checkout -b feature/AmazingFeature)
